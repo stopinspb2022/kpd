@@ -15,3 +15,6 @@ github  git@github.com:stopinspb2022/kpd.git (fetch)
 github  git@github.com:stopinspb2022/kpd.git (push)
 origin  git@gitflic.ru:stopinspb/kpd.git (fetch)
 origin  git@gitflic.ru:stopinspb/kpd.git (push)
+
+git remote show origin
+
