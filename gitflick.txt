@@ -17,4 +17,4 @@ origin  git@gitflic.ru:stopinspb/kpd.git (fetch)
 origin  git@gitflic.ru:stopinspb/kpd.git (push)
 
 git remote show origin
-
+на оба
