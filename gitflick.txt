@@ -4,7 +4,14 @@ git commit -m "Initial commit"
 git push -u origin master 
 
 
-
+# 1. Удаляем текущую запутавшуюся привязку github
+git remote remove github
+# 2. Добавляем GitFlic как основной репозиторий (origin)
+git remote add origin git@gitflic.ru:stopinspb/kpd.git
+# 3. Добавляем GitHub как дополнительный репозиторий (github)
 git remote add github git@github.com:stopinspb2022/kpd.git
-git remote set-url --add --push origin https://github.com
-
+git remote -v
+github  git@github.com:stopinspb2022/kpd.git (fetch)
+github  git@github.com:stopinspb2022/kpd.git (push)
+origin  git@gitflic.ru:stopinspb/kpd.git (fetch)
+origin  git@gitflic.ru:stopinspb/kpd.git (push)
