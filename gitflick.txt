@@ -1,0 +1,4 @@
+git remote add origin git@gitflic.ru:stopinspb/kpd.git
+git add .
+git commit -m "Initial commit"
+git push -u origin master 
