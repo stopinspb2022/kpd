@@ -2,3 +2,9 @@ git remote add origin git@gitflic.ru:stopinspb/kpd.git
 git add .
 git commit -m "Initial commit"
 git push -u origin master 
+
+
+
+git remote add github git@github.com:stopinspb2022/kpd.git
+git remote set-url --add --push origin https://github.com
+
